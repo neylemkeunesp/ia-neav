@@ -1,0 +1,204 @@
+\documentclass[aspectratio=169,12pt]{beamer}
+
+% Pacotes necessários
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amsfonts,amssymb}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+
+% Configuração do tema dark
+\usetheme{Madrid}
+\usecolortheme{beaver}
+
+% Cores personalizadas
+\definecolor{darkbg}{RGB}{26,26,26}
+\definecolor{darkfg}{RGB}{229,229,229}
+\definecolor{accent}{RGB}{102,126,234}
+\definecolor{secondary}{RGB}{118,75,162}
+
+% Configuração das cores do tema
+\setbeamercolor{background canvas}{bg=darkbg}
+\setbeamercolor{normal text}{fg=darkfg}
+\setbeamercolor{structure}{fg=accent}
+\setbeamercolor{title page}{fg=darkfg}
+\setbeamercolor{frametitle}{fg=darkfg,bg=accent}
+\setbeamercolor{block title}{fg=white,bg=accent}
+\setbeamercolor{block body}{fg=darkfg,bg=darkbg!80}
+\setbeamercolor{item}{fg=accent}
+
+% Navegação e footline
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+
+% Configurações de hyperlink
+\hypersetup{
+    colorlinks=true,
+    linkcolor=accent,
+    urlcolor=accent,
+    citecolor=accent
+}
+
+% Informações da Apresentação
+\title[Ecossistemas de Inteligência Artificial na transformação  Institucional: estratégias e impactos]{A Evolução da Computação: De Platão a Aristóteles}
+\subtitle{Uma breve introdução filosófica}
+\author{Ney Lemke \\ Denis Salvadeo}
+\institute[Neav / UNESP]{Núcleo de Estudos Avançados (Neav)\\Unesp}
+\date{\today}
+
+\begin{document}
+
+% ======================================
+% SLIDE 1: ABERTURA
+% ======================================
+\begin{frame}
+    \titlepage
+    \begin{center}
+        \textcolor{accent}{\faBrain\, \faLightbulb\, \faUniversity}
+    \end{center}
+\end{frame}
+
+% ======================================
+% SLIDE 2: INTRODUÇÃO
+% ======================================
+\begin{frame}{Introdução: O Paradoxo da Computação Contemporânea}
+    \begin{itemize}
+        \item A Inteligência Artificial levanta questões que não são apenas tecnológicas, mas \textbf{epistemológicas} e \textbf{filosóficas}.
+        \item O salto qualitativo recente marca uma transição profunda nas fundações da computação: passamos de um racionalismo lógico-dedutivo para um empirismo estocástico.
+        \item \textbf{Objetivo:} Explorar esta evolução, tecendo paralelos com a história da filosofia (Platão vs Aristóteles) e com as duas fases do pensamento de Ludwig Wittgenstein.
+    \end{itemize}
+\end{frame}
+
+% ======================================
+% SLIDE 3: O CENEÁRIO DA IA
+% ======================================
+\begin{frame}{Panorama da Inteligência Artificial}
+    \begin{center}
+        \includegraphics[height=0.75\textheight,keepaspectratio]{diferentesia.jpg}
+    \end{center}
+\end{frame}
+
+% ======================================
+% SLIDE 4: O IDEAL PLATÔNICO
+% ======================================
+\begin{frame}{A Ciência da Computação Clássica: O Ideal Platônico}
+    \begin{itemize}
+        \item Desde Boole, Turing e von Neumann, a computação iniciou como a materialização prática da lógica formal e dedutiva.
+        \item \textbf{O Mundo das Ideias:} A programação tradicional (Software 1.0) opera através de regras exatas criadas \textit{a priori}.
+        \item \textbf{A IA Simbólica (GOFAI\footnote{GOFAI (\textit{Good Old-Fashioned Artificial Intelligence} ou IA à Moda Antiga): termo cunhado por John Haugeland na década de 1980 para descrever a abordagem clássica focada em raciocínio lógico e manipulação simbólica.}):} Acreditava-se ser possível simular a mente humana mapeando as "leis universais do pensamento" por meio de sistemas lógicos inflexíveis.
+    \end{itemize}
+\end{frame}
+
+% ======================================
+% SLIDE 4: O JOVEM WITTGENSTEIN
+% ======================================
+\begin{frame}{Paralelo: O Jovem Wittgenstein e o Tractatus}
+    \begin{block}{Tractatus Logico-Philosophicus (1921)}
+        \textit{"O mundo é a totalidade dos fatos, não das coisas."} (1.1) \\
+        \textit{"Sobre aquilo de que não se pode falar, deve-se calar."} (7)
+    \end{block}
+    \begin{itemize}
+        \item Para o jovem Wittgenstein, a linguagem possui uma forma lógica, servindo como um \textbf{retrato matemático/lógico} do mundo.
+        \item O sentido das coisas encontra-se nesta correspondência biunívoca entre linguagem e a estrutura do mundo real.
+        \item \textbf{Na Computação:} Esta é a época dos algoritmos duros e baseados em regras precisas. Sem formalismo sintático impecável, o sistema quebra.
+    \end{itemize}
+\end{frame}
+
+% ======================================
+% SLIDE 5: A CRISE DO FORMALISMO
+% ======================================
+\begin{frame}{A Crise do Formalismo Lógico}
+    \begin{itemize}
+        \item A IA puramente simbólica esbarrou na implacável complexidade e nuvem ruidosa do mundo real (Paradoxo de Moravec).
+        \item Como codificar a intuição humana, a polissemia de uma poesia ou o "senso comum" em uma série finita de axiomas e regras \textit{IF-THEN}?
+        \item A necessidade natural da máquina de lidar com a multiplicidade do mundo exigiu abandonar a perfeição do Mundo das Ideias platônico.
+    \end{itemize}
+\end{frame}
+
+% ======================================
+% SLIDE 5: O PARADOXO DE MORAVEC
+% ======================================
+\begin{frame}{O Paradoxo de Moravec (1980s)}
+    \begin{block}{O Paradoxo}
+        Para os computadores, coisas ditas "difíceis" (raciocínio algébrico/lógico de nível adulto) exigem muito pouco poder educacional. Já atividades instintivas (andar, destreza sensório-motora de uma criança de um ano) requerem imenso poder computacional.
+    \end{block}
+    \begin{itemize}
+        \item \textbf{O Fracasso das Simulações Logísticas:} Percebeu-se que programar dedutivamente milhões de regras \textit{IF-THEN} explícitas nunca cobriria as complexidades implícitas (polissemia, arranjo visual, contextos físicos do mundo).
+        \item Para a computação, o mundo de Platão mostrou-se estéril como método de ensino empírico - sem intuição humana baseada em evolução, o programa ficava cego na vida real.
+    \end{itemize}
+\end{frame}
+
+% ======================================
+% SLIDE 6: A VIRADA EMPÍRICA
+% ======================================
+\begin{frame}{A Virada Empírica: O Retorno a Aristóteles}
+    \begin{itemize}
+        \item O eixo epistemológico da computação moveu-se da indução \textit{a priori} para a observação sensorial/empírica \textit{a posteriori}.
+        \item \textbf{O Empirismo na IA (Machine Learning):} O conhecimento é agora inferido da experiência, isto é, construído indutivamente a partir de volumes massivos de dados.
+        \item Ao invés de darmos a regra para a máquina inferir o resultado, entregamos os exemplos vividos para que a própria máquina abstraia as regras de padronização, aproximando-se da filosofia empirista.
+    \end{itemize}
+\end{frame}
+
+% ======================================
+% SLIDE 7: O VELHO WITTGENSTEIN
+% ======================================
+\begin{frame}{Paralelo: O Velho Wittgenstein e as Investigações}
+    \begin{block}{Investigações Filosóficas (1953)}
+        \textit{"O significado de uma palavra é o seu uso na linguagem."} (\$43)
+    \end{block}
+    \begin{itemize}
+        \item Wittgenstein abandona o rigor estruturalista: o sentido da linguagem não depende do encaixe lógico com o mundo real.
+        \item Introduz o conceito de \textbf{"Jogos de Linguagem"}: a linguagem é orgânica, social e regida pelo contexto e pela prática diária.
+        \item Palavras formam "semelhanças de família" — são ferramentas cuja validação ocorre na prática e no costume, não num quadro formal exato.
+    \end{itemize}
+\end{frame}
+
+% ======================================
+% SLIDE 8: IA GENERATIVA
+% ======================================
+\begin{frame}{IA Generativa (LLMs): O Triunfo do Uso}
+    \begin{itemize}
+        \item Grandes Modelos de Linguagem (ChatGPT, Gemini) são a mais alta consagração tecnológica das \textit{Investigações Filosóficas}.
+        \item Um LLM não tem em sua arquitetura uma árvore gramatical ou um \textit{dicionário lógico} rigoroso de fatos do mundo (o Tractatus decai).
+        \item O bot \textit{fala} porque identificou estatisticamente as leis de uso das palavras pelo jogo de linguagem de bilhões de interações humanas espalhadas no ambiente empírico (Web).
+    \end{itemize}
+\end{frame}
+
+% ======================================
+% SLIDE 9: CONCLUSÃO E IMPACTO
+% ======================================
+\begin{frame}{Conclusão: O Desafio Multidisciplinar}
+    \begin{itemize}
+        \item A Computação deixou as torres de marfim do rigor puramente lógico-matemático para abraçar o ruído empírico, a ética humana e a sociologia (o Mundo Terrestre de Aristóteles).
+        \item A \textbf{Engenharia de Prompt} não é mais programação clássica, mas habilidade em dominar jogos fluidos de linguagem e semântica.
+        \item \textbf{Reflexão Neav:} A responsabilidade moral sobre a IA agora recai na experiência civilizatória que proporcionamos como "treino" ou repertório. Nossos próprios defeitos são os dados de base deste novo empirismo maquínico.
+    \end{itemize}
+\end{frame}
+
+% ======================================
+% SLIDE 10: O IMPACTO NA UNIVERSIDADE
+% ======================================
+\begin{frame}{O Impacto na Universidade e na Pesquisa Científica}
+    \begin{itemize}
+        \item \textbf{Produção de Conhecimento:} A avaliação baseada no currículo e na escrita muda radicalmente. A IA generativa consolida o conhecimento já estruturado; o diferencial humano passa a ser o \textit{questionamento} e a \textit{curadoria crítica} (a "arte da dúvida").
+        \item \textbf{Câmara de Eco vs. Descoberta Científica:} Modelos que estatisticamente repetem o "consenso" (jogo de linguagem dominante) tendem à mediocridade do meio termo. Como manter o disruptivo, a quebra de paradigma na Ciência?
+        \item \textbf{O Papel Acadêmico:} A Universidade não pode ser apenas "usuária" de IAs corporativas; ela deve focar em \textbf{IAs éticas e transparentes}, voltando a discutir a \textit{epistemologia} por trás dessas caixas-pretas estocásticas.
+    \end{itemize}
+\end{frame}
+
+% ======================================
+% SLIDE 11: OBRIGADO
+% ======================================
+\begin{frame}{Encerramento e Debate}
+    \begin{center}
+        \textbf{Obrigado!}\\
+        \vspace{1.5cm}
+        \textcolor{accent}{\faComments} \hspace{0.5cm} \textbf{Aberto ao Diálogo} \\
+        \vspace{1cm}
+        \small{Núcleo de Estudos Avançados (Neav)}
+    \end{center}
+\end{frame}
+
+\end{document}
