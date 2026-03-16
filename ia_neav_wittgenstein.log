@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex 2024.10.5)  14 MAR 2026 22:03
+This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex 2024.10.5)  14 MAR 2026 22:18
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -987,11 +987,11 @@ Package rerunfilecheck Info: File `ia_neav_wittgenstein.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 26024 strings out of 478287
- 518233 string characters out of 5849289
+ 26030 strings out of 478287
+ 518328 string characters out of 5849289
  751127 words of memory out of 5000000
- 43679 multiletter control sequences out of 15000+600000
- 482672 words of font info for 75 fonts, out of 8000000 for 9000
+ 43685 multiletter control sequences out of 15000+600000
+ 484320 words of font info for 81 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  128i,11n,122p,452b,545s stack positions out of 5000i,500n,10000p,200000b,80000s
 {/usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-ts1.enc}{/usr/share/texli
@@ -1006,7 +1006,7 @@ f-dist/fonts/type1/public/amsfonts/cm/cmss10.pfb></usr/share/texlive/texmf-dist
 /amsfonts/cm/cmssbx10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/ams
 fonts/cm/cmssi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts
 /cm/cmssi12.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfss1200.pfb>
-Output written on ia_neav_wittgenstein.pdf (13 pages, 515860 bytes).
+Output written on ia_neav_wittgenstein.pdf (13 pages, 516010 bytes).
 PDF statistics:
  200 PDF objects out of 1000 (max. 8388607)
  130 compressed objects within 2 object streams
